@@ -1,4 +1,4 @@
-# EXE · 3-3-3
+# EXEC · An Execution Layer for Tasks
 
 Plan tomorrow tonight. Do it tomorrow. See what slipped, without guilt.
 
@@ -29,7 +29,7 @@ It's a static site (just the `dist/` folder), so any free static host works.
 **Cloudflare Pages, direct upload (no Git)**
 ```
 npm run build
-npx wrangler pages deploy dist --project-name exe
+npx wrangler pages deploy dist --project-name exec
 ```
 With direct upload, the Supabase keys come from your local `.env.local` at build time.
 

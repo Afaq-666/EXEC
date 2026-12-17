@@ -1,6 +1,6 @@
 {
-  "name": "EXE · 3-3-3",
-  "short_name": "EXE",
+  "name": "EXEC · An Execution Layer for Tasks",
+  "short_name": "EXEC",
   "description": "Plan tomorrow's 3-3-3 tonight. Do it tomorrow.",
   "start_url": "./",
   "scope": "./",

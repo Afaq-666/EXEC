@@ -1,4 +1,4 @@
-# EXE — 3-3-3 execution app
+# EXEC — An Execution Layer for Tasks
 
 A personal planning app: plan tomorrow's 3-3-3 list the night before, do it the
 next day, see what slipped in the Week tab. Installable PWA (React + Vite + TS),
