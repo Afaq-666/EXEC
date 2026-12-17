@@ -1,0 +1,16 @@
+# Cloudflare Pages response headers.
+# The service worker and the page must always be re-checked, or installed copies
+# can keep running an old version after you deploy.
+/sw.js
+  Cache-Control: no-cache
+/
+  Cache-Control: no-cache
+/index.html
+  Cache-Control: no-cache
+/manifest.webmanifest
+  Content-Type: application/manifest+json
+  Cache-Control: no-cache
+
+# Vite puts a content hash in every file name under /assets/, so these never change.
+/assets/*
+  Cache-Control: public, max-age=31536000, immutable
